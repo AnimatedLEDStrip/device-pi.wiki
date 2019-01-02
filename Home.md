@@ -15,6 +15,6 @@ This is similar to an AnimatedLEDStrip, but with concurrency added. This is the 
 Concurrency adds many more possiblities for animations and allows multiple animations to be run in parallel on the same strip. The Pixel Marathon and Stack Overflow animations would not be possible without concurrency.
 
 ## Emulation
-This library supports emulation of a LED strip (AnimatedLEDStripConcurrent and LEDStripConcurrent only at this point), such as the `WS281xEmulator` in the [LED_Server](https://github.com/AnimatedLEDStrip/LED_Server) project. This is accomplished with the `EmulatedWS281x` class, which acts like the WS281x class in the diozero-ws281x-java library, but doesn't try to send any data to LEDs.
+This library supports emulation of a LED strip (AnimatedLEDStripConcurrent and LEDStripConcurrent only at this point), such as in the `WS281xEmulator` in the [LED_Server](https://github.com/AnimatedLEDStrip/LED_Server) project. This is accomplished with the `EmulatedWS281x` class, which acts like the WS281x class in the diozero-ws281x-java library, but doesn't try to send data to any LEDs.
 
 An emulated LED strip can be requested by passing `emulated = true` as an argument when constructing an AnimatedLEDStripConcurrent or LEDStripConcurrent instance.
