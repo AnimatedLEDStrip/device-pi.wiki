@@ -7,4 +7,4 @@
 |delay|Optional|50|
 
 ## Description
-Similar to Sparkle but pixels fade back to color2.
+Similar to [Sparkle](Sparkle) but pixels fade back to color2.
