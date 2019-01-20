@@ -13,6 +13,6 @@ This is similar to an AnimatedLEDStripAsynchronous, but with concurrency added. 
 The AnimatedLEDStripAsynchronous class is essentially a port of the original C++ AnimatedLEDStrip class.
 
 ## Emulation
-This library supports emulation of a LED strip, such as in the `WS281xEmulator` in the [LED_Server](https://github.com/AnimatedLEDStrip/LED_Server) project. This is accomplished with the `EmulatedWS281x` class, which acts like the WS281x class in the diozero-ws281x-java library but doesn't try to send data to any LEDs.
+This library supports emulation of a LED strip, such as in the `WS281xEmulator` in the [AnimatedLEDStripServer](https://github.com/AnimatedLEDStrip/AnimatedLEDStripServer) project. This is accomplished with the `EmulatedWS281x` class, which acts like the WS281x class in the diozero-ws281x-java library but doesn't try to send data to any LEDs.
 
 An emulated LED strip can be requested by passing `emulated = true` as an argument when constructing an AnimatedLEDStrip or LEDStrip.
