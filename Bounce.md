@@ -7,4 +7,4 @@
 |delay|Optional|10|
 
 ## Description
-Similar to Bounce to Color but the ends fade to color2 after being set to color1.
+Similar to [Bounce to Color](Bounce-to-Color) but the ends fade to color2 after being set to color1.
