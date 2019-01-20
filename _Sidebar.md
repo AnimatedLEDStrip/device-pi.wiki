@@ -1,4 +1,5 @@
 - [Home](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/wiki)
+- [Running an Animation](Running-an-Animation)
 - **Animations**
   - [Alternate](Alternate)
   - [Bounce](Bounce)
