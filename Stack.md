@@ -1,5 +1,6 @@
-# Stack
 ## [Animation Info](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/src/main/java/animatedledstrip/leds/AnimationInfo.kt)
+*[Non-repetitive](https://animatedledstrip.github.io/AnimatedLEDStripKotlinPi/animatedledstrip-kotlin-pi/animatedledstrip.leds/-non-repetitive/index.html)*
+
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
 |color1|Required|
