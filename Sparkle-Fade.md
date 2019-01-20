@@ -2,8 +2,8 @@
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
 |color1|Required|
-|color2|Optional|[CCBlack](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/src/main/java/animatedledstrip/ccpresets/CCPresets.kt#L73)
+|color2|Optional|[CCBlack](https://animatedledstrip.github.io/AnimatedLEDStripKotlinPi/animatedledstrip-kotlin-pi/animatedledstrip.ccpresets/-c-c-black.html)
 |delay|Optional|50|
 
 ## Description
-Similar to [Sparkle](Sparkle) but pixels fade back to color2.
+Similar to [Sparkle](Sparkle) but pixels fade back to `color2`.
