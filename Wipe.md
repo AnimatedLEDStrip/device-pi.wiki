@@ -7,7 +7,7 @@
 |direction|Required|
 
 ## Description
-Similar to a Pixel Run animation, but the pixels do not revert to their
+Similar to a [Pixel Run](Pixel-Run) animation, but the pixels do not revert to their
 original color.
 
 ## Animation Signature
