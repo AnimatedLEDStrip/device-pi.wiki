@@ -6,7 +6,7 @@
 |delay|Optional|50|
 
 ## Description
-Very similar to the Sparkle animation, but the LEDs are not reverted to their
+Very similar to the [Sparkle](Sparkle) animation, but the LEDs are not reverted to their
 original color after the sparkle. A separate thread is created for each
 pixel. Each thread waits for 0-5 seconds before sparkling its pixel.
 
