@@ -8,8 +8,8 @@ leds.run(animation)
 ## AnimationData
 ### Animation Parameters
 The AnimationData class holds information about the animation that will be run including parameters such as
-color, direction, etc. See individual animation pages for details on which parameters are required, optional, or not used. The parameters it holds are:
-- `animation: Animation` - **(required)** The animation that will be run. See [`Animation`](https://animatedledstrip.github.io/AnimatedLEDStripKotlinPi/animatedledstrip-kotlin-pi/animatedledstrip.leds/-animation/index.html) enum for options.
+color, direction, etc. See individual animation pages for details on which parameters are required, optional, or not used for that animation. The parameters it holds are:
+- `animation: Animation` - **(required)** The animation that will be run. See the [`Animation`](https://animatedledstrip.github.io/AnimatedLEDStripKotlinPi/animatedledstrip-kotlin-pi/animatedledstrip.leds/-animation/index.html) enum for options.
 - `color1: ColorContainer` - The first color.
 - `color2: ColorContainer` - The second color.
 - `color3: ColorContainer` - The third color.
