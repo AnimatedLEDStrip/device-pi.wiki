@@ -9,7 +9,7 @@
 |spacing|Optional|3|
 
 ## Description
-Similar to Pixel Run but with multiple leds at a specified spacing.
+Similar to Pixel Run but with multiple LEDs at a specified spacing.
 
 ## Animation Signature
 ![Multi-Pixel Run Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/multi_pixel_run.png)
