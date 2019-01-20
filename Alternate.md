@@ -1,0 +1,13 @@
+# Alternate
+## [Animation Info](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/src/main/java/animatedledstrip/leds/AnimationInfo.kt)
+|Parameter|Requirement|Default|
+|:-:|:-:|:-:|
+|color1|Required|
+|color2|Required|
+|delay|Optional|1000|
+
+## Description
+Strip alternates between color1 and color2 at the specified rate (delay between changes).
+
+## Animation Signature
+![Alternate Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/alternate.png)
