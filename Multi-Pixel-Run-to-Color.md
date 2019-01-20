@@ -1,0 +1,14 @@
+# Multi-Pixel Run to Color
+## [Animation Info](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/src/main/java/animatedledstrip/leds/AnimationInfo.kt)
+|Parameter|Requirement|Default|
+|:-:|:-:|:-:|
+|color1|Required|
+|delay|Optional|150|
+|direction|Required|
+|spacing|Optional|3|
+
+## Description
+Similar to Multi-Pixel Run but leds do not revert back to their original color.
+
+## Animation Signature
+![Multi-Pixel Run to Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/multi_pixel_run_to_color.png)
