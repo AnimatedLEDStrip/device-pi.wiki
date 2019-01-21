@@ -8,5 +8,5 @@
 |color5|Required|
 |delay|Optional|8|
 
-## Animation Signature
+## [Animation Signature](Animation-Signatures)
 ![Pixel Marathon Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/pixel_marathon.png)
