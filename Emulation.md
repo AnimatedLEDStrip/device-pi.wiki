@@ -1,0 +1,3 @@
+This library supports emulation of a LED strip, such as in the `WS281xEmulator` in the [AnimatedLEDStripServer](https://github.com/AnimatedLEDStrip/AnimatedLEDStripServer) project. This is accomplished with the `EmulatedWS281x` class, which acts like the `WS281x` class in the diozero-ws281x-java library but doesn't try to send data to any LEDs.
+
+An emulated LED strip can be requested by passing `emulated = true` as a parameter when constructing an AnimatedLEDStrip or LEDStrip.
