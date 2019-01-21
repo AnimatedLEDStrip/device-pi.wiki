@@ -1,7 +1,10 @@
 Animations are run by sending an AnimationData instance to the run method of an AnimatedLEDStrip:
 ```
 val leds = AnimatedLEDStrip(240, 10)
-val animation = AnimationData().animation(Animation.WIPE).direction(Direction.FORWARD).color(CCGreen)
+val animation = AnimationData()
+                  .animation(Animation.WIPE)
+                  .direction(Direction.FORWARD)
+                  .color(CCGreen)
 leds.run(animation)
 ```
 
