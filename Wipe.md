@@ -11,5 +11,5 @@
 Similar to a [Pixel Run](Pixel-Run) animation, but the pixels do not revert to their
 original color.
 
-## Animation Signature
+## [Animation Signature](Animation-Signatures)
 ![Wipe Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/wipe.png)
