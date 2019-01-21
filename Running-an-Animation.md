@@ -31,7 +31,11 @@ AnimationData is created with `AnimationData()`. After creation, you can modify 
 Every parameter has methods that will set its value and return the AnimationData instance. Thus, method calls can be chained together:
 ```
 val animation1 = AnimationData().animation(Animation.COLOR).color(0xFF)
-val animation2 = AnimationData().animation(Animation.MULTIPIXELRUN).color1(CCBlue).direction(Direction.FORWARD).spacing(5)
+val animation2 = AnimationData()
+                   .animation(Animation.MULTIPIXELRUN)
+                   .color1(CCBlue)
+                   .direction(Direction.FORWARD)
+                   .spacing(5)
 ```
 #### Property Access
 All parameters are public, thus they can be set as properties:
