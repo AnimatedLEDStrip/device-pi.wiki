@@ -8,5 +8,5 @@
 ## Description
 Strip alternates between `color1` and `color2` at the specified rate (`delay` milliseconds between changes).
 
-## Animation Signature
+## [Animation Signature](Animation-Signatures)
 ![Alternate Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/alternate.png)
