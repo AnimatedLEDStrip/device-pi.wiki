@@ -16,4 +16,5 @@
   - [Stack](Stack)
   - [Stack Overflow](Stack-Overflow)
   - [Wipe](Wipe)
+- [Animation Signatures](Animation-Signatures)
 - [Emulation](Emulation)
