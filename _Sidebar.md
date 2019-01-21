@@ -16,6 +16,6 @@
   - [Stack](Stack)
   - [Stack Overflow](Stack-Overflow)
   - [Wipe](Wipe)
-- [Repetitive vs Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
+- [Repetitive Animations vs Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
 - [Animation Signatures](Animation-Signatures)
 - [Emulation](Emulation)
