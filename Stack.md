@@ -7,5 +7,5 @@
 |delay|Optional|10|
 |direction|Required|
 
-## Animation Signature
+## [Animation Signature](Animation-Signatures)
 ![Stack Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/stack.png)
