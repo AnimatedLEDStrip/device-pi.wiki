@@ -8,7 +8,7 @@ val animation = AnimationData()
 leds.run(animation)
 ```
 
-## AnimationData
+## [AnimationData](https://animatedledstrip.github.io/AnimatedLEDStripKotlinPi/animatedledstrip-kotlin-pi/animatedledstrip.leds/-animation-data/index.html)
 ### Animation Parameters
 The AnimationData class holds information about the animation that will be run including parameters such as
 color, direction, etc. See individual animation pages for details on which parameters are required, optional, or not used for that animation. The parameters it holds are:
