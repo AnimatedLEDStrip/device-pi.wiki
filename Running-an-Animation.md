@@ -26,7 +26,7 @@ color, direction, etc. See individual animation pages for details on which param
 - `spacing: Int` - The spacing used in the animation. Typically the spacing between lit LEDs, such as with the [Multi-Pixel Run](Multi-Pixel-Run)-type animations.
 
 ### Creating an AnimationData instance
-An AnimationData instance is created with `AnimationData()`. After creation, you can modify the values stored in the instance before running it. This can be done in one of two ways:
+An AnimationData instance is created with `AnimationData()`. After creation, you can modify the values stored in the instance before running its animation. This can be done in one of two ways:
 #### Method Chaining
 Every parameter has methods that will set its value and return the AnimationData instance. Thus, method calls can be chained together:
 ```
