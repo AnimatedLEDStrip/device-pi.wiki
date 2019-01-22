@@ -1,4 +1,8 @@
 ## [Animation Info](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/src/main/java/animatedledstrip/leds/AnimationInfo.kt)
+[![AnimatedLEDStrip Supported](https://img.shields.io/badge/AnimatedLEDStrip-supported-green.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/wiki#animatedledstrip)
+[![AnimatedLEDStripAsynchronous Supported](https://img.shields.io/badge/AnimatedLEDStripAsynchronous-supported-green.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/wiki#animatedledstripasynchronous)
+[![Repetitive](https://img.shields.io/badge/%20-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
+
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
 |colorList|Required|
