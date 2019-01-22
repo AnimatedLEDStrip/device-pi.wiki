@@ -7,7 +7,7 @@ The AnimatedLEDStrip project started as a project for the Software Design class 
 There are two important classes in the library: `AnimatedLEDStrip` and `AnimatedLEDStripAsynchronous`.
 
 ### [AnimatedLEDStrip](https://animatedledstrip.github.io/AnimatedLEDStripKotlinPi/animatedledstrip-kotlin-pi/animatedledstrip.leds/-animated-l-e-d-strip/index.html)
-This is similar to an AnimatedLEDStripAsynchronous, but with concurrency added. This is the main focus of development in the library at this time. Most new animations are added here. Concurrency adds many more possibilities for animations and allows multiple animations to be run in parallel on the same strip. The Pixel Marathon and Stack Overflow animations would not be possible without concurrency.
+This is similar to `AnimatedLEDStripAsynchronous`, but with concurrency added. This is the main focus of development in the library at this time. Most new animations are added here. Concurrency adds many more possibilities for animations and allows multiple animations to be run in parallel on the same strip. The Pixel Marathon and Stack Overflow animations would not be possible without concurrency.
 
 ### [AnimatedLEDStripAsynchronous](https://animatedledstrip.github.io/AnimatedLEDStripKotlinPi/animatedledstrip-kotlin-pi/animatedledstrip.leds/-animated-l-e-d-strip-asynchronous/index.html)
-The AnimatedLEDStripAsynchronous class is essentially a port of the original C++ AnimatedLEDStrip class.
+The `AnimatedLEDStripAsynchronous` class is essentially a port of the original C++ AnimatedLEDStrip class. Not all animations are supported by the `AnimatedLEDStripAsynchronous` class, supported animations are marked with ![AnimatedLEDStripAsynchronous Supported](https://img.shields.io/badge/AnimatedLEDStripAsynchronous-supported-green.svg).
