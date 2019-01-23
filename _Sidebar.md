@@ -10,6 +10,7 @@
   - [Pixel Run](Pixel-Run)
   - [Pixel Run with Trail](Pixel-Run-with-Trail)
   - [Smooth Chase](Smooth-Chase)
+  - [Smooth Fade](Smooth-Fade)
   - [Sparkle](Sparkle)
   - [Sparkle Fade](Sparkle-Fade)
   - [Sparkle to Color](Sparkle-to-Color)
